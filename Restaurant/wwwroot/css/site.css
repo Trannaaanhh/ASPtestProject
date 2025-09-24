@@ -1,0 +1,25 @@
+﻿/* Navbar */
+.navbar {
+    background: #0078FF !important; /* xanh dương tươi */
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+.footer-bottom {
+    background-color: #0078FF; /* xanh dương tươi */
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+    .footer-bottom a {
+        color: #e2e8f0;
+        text-decoration: none;
+    }
+
+        .footer-bottom a:hover {
+            text-decoration: underline;
+            color: #cce7ff; /* nhạt hơn khi hover */
+        }

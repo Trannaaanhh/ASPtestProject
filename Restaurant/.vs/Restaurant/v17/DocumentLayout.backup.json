@@ -1,0 +1,301 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\controllers\\menuitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:controllers\\menuitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\models\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:models\\menucategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\views\\menuitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:views\\menuitems\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\views\\menuitems\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:views\\menuitems\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\views\\menuitems\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:views\\menuitems\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\views\\menuitems\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:views\\menuitems\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\models\\tax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:models\\tax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\models\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:models\\restaurantcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|d:\\thegioilaptrinh\\transanhscodingspace\\restaurant\\restaurant\\wwwroot\\css\\menuitem.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{37BE4510-F1B2-42D2-9B99-36EF0664EF08}|Restaurant.csproj|solutionrelative:wwwroot\\css\\menuitem.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "Models\\MenuItem.cs",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\MenuItem.cs",
+              "RelativeToolTip": "Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:35:30.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RestaurantContext.cs",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\RestaurantContext.cs",
+              "RelativeDocumentMoniker": "Models\\RestaurantContext.cs",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\RestaurantContext.cs",
+              "RelativeToolTip": "Models\\RestaurantContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:35:51.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Tax.cs",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\Tax.cs",
+              "RelativeDocumentMoniker": "Models\\Tax.cs",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\Tax.cs",
+              "RelativeToolTip": "Models\\Tax.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA2wA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:27:54.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T07:03:20.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\MenuItems\\Create.cshtml",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Create.cshtml",
+              "RelativeToolTip": "Views\\MenuItems\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T02:48:06.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\MenuItems\\Edit.cshtml",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Edit.cshtml",
+              "RelativeToolTip": "Views\\MenuItems\\Edit.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAuwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T03:01:04.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\MenuItems\\Delete.cshtml",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Delete.cshtml",
+              "RelativeToolTip": "Views\\MenuItems\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T03:07:27.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\MenuItems\\Index.cshtml",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\MenuItems\\Index.cshtml",
+              "RelativeToolTip": "Views\\MenuItems\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T01:39:09.419Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MenuItemsController.cs",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Controllers\\MenuItemsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MenuItemsController.cs",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Controllers\\MenuItemsController.cs",
+              "RelativeToolTip": "Controllers\\MenuItemsController.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAuwHUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:36:22.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MenuCategory.cs",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\MenuCategory.cs",
+              "RelativeDocumentMoniker": "Models\\MenuCategory.cs",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Models\\MenuCategory.cs",
+              "RelativeToolTip": "Models\\MenuCategory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T09:01:28.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAiwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T07:03:03.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-27T01:33:51.928Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T01:34:52.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAuwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T01:42:05.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Privacy.cshtml",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T07:03:23.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-27T07:10:30.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "menuitem.css",
+              "DocumentMoniker": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\wwwroot\\css\\menuitem.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\menuitem.css",
+              "ToolTip": "D:\\TheGioiLapTrinh\\TransAnhsCodingspace\\Restaurant\\Restaurant\\wwwroot\\css\\menuitem.css",
+              "RelativeToolTip": "wwwroot\\css\\menuitem.css",
+              "ViewState": "AgIAACsAAAAAAAAAAAAqwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-27T10:10:09.688Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

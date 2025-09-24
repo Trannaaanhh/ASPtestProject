@@ -1,0 +1,67 @@
+﻿/* Form container */
+.menuitem-form {
+    max-width: 700px; /* Giới hạn chiều rộng */
+    margin: 30px auto; /* Canh giữa */
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Tiêu đề trang */
+.page-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: 600;
+    color: #2b6cb0;
+}
+
+/* Label */
+.menuitem-form label {
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #2d3748;
+}
+
+/* Input, select, textarea */
+.menuitem-form .form-control,
+.menuitem-form textarea,
+.menuitem-form select {
+    border-radius: 6px;
+    padding: 8px 12px;
+}
+
+/* Checkbox */
+.menuitem-form .form-check {
+    margin-top: 10px;
+}
+
+/* Buttons */
+.menuitem-form .btn {
+    min-width: 120px;
+    border-radius: 6px;
+    margin-right: 10px;
+}
+
+.menuitem-form .btn-success {
+    background: #38a169;
+    border: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+    .menuitem-form .btn-success:hover {
+        background: #2f855a;
+    }
+
+.menuitem-form .btn-secondary {
+    background: #718096;
+    border: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+    .menuitem-form .btn-secondary:hover {
+        background: #4a5568;
+    }
